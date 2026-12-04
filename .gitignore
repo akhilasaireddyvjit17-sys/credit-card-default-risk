@@ -1,0 +1,5 @@
+data/raw/*.xls
+data/raw/*.zip
+*.db
+.env
+.ipynb_checkpoints/
