@@ -1,0 +1,5 @@
+limit_tier,customers,defaults,default_rate_pct,min_limit,max_limit
+1-Low,7676,2440,31.79,10000.0,50000.0
+2-Medium,7614,1882,24.72,60000.0,140000.0
+3-High,7643,1326,17.35,150000.0,240000.0
+4-Premium,7067,988,13.98,250000.0,1000000.0

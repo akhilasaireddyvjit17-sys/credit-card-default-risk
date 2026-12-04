@@ -10,7 +10,7 @@ Predicting which credit card customers will default next month, using 30,000 cus
 
 ## Progress
 - [x] Week 1 — Data ingestion, cleaning, feature engineering and EDA
-- [ ] Week 2 — Database and SQL
+- [x] Week 2 — Database and SQL
 - [ ] Week 3 — Machine-learning model
 - [ ] Week 4 — Dashboard and final package
 

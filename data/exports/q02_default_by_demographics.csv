@@ -1,0 +1,13 @@
+dimension,segment,customers,defaults,default_rate_pct
+age_group,21-25,3871,1032,26.66
+age_group,26-35,12938,2565,19.83
+age_group,36-45,8522,1861,21.84
+age_group,46-55,3825,954,24.94
+age_group,56+,844,224,26.54
+education,Graduate school,10585,2036,19.23
+education,High school,4917,1237,25.16
+education,Others,468,33,7.05
+education,University,14030,3330,23.73
+marriage,Married,13659,3206,23.47
+marriage,Others,377,89,23.61
+marriage,Single,15964,3341,20.93
