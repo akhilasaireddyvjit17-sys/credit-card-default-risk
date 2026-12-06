@@ -1,0 +1,5 @@
+KPI,Power BI,Python,Difference %,Within ±0.5%
+total_credit_exposure_nt,1537381257.0,1537381257.0,0.0,True
+overall_default_rate_pct,22.12,22.12,0.0,True
+flagged_accounts,1498.0,1498.0,0.0,True
+capital_at_risk_nt,43056640.0,43056640.0,0.0,True
