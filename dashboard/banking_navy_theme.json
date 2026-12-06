@@ -1,0 +1,23 @@
+{
+  "name": "Banking Navy",
+  "dataColors": ["#004C8F", "#5B9BD5", "#D7263D", "#F2A900", "#2E8B57", "#7F8C8D", "#9DB7D5", "#1F2A44"],
+  "foreground": "#1F2A44",
+  "background": "#FFFFFF",
+  "tableAccent": "#004C8F",
+  "good": "#2E8B57",
+  "neutral": "#F2A900",
+  "bad": "#D7263D",
+  "textClasses": {
+    "title":   { "fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#1F2A44" },
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 26, "color": "#004C8F" },
+    "label":   { "fontFace": "Segoe UI", "fontSize": 10, "color": "#5A6275" }
+  },
+  "visualStyles": {
+    "*": { "*": {
+      "border": [{ "show": true, "color": { "solid": { "color": "#D9DEE7" } }, "radius": 8 }]
+    } },
+    "page": { "*": {
+      "background": [{ "color": { "solid": { "color": "#F4F6F9" } }, "transparency": 0 }]
+    } }
+  }
+}
