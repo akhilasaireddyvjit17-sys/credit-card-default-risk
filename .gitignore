@@ -3,3 +3,4 @@ data/raw/*.zip
 *.db
 .env
 .ipynb_checkpoints/
+__pycache__/
