@@ -11,5 +11,7 @@
 | 7 | Model | Class weights used instead of SMOTE | Better recall in cross-validation |
 | 8 | Model | Missed default costs 5 × a false alarm | PRD planning assumption |
 | 9 | Model | Threshold 0.19 = lowest cost with recall ≥ 0.60 and precision ≥ 0.40 | Notebook 04, Step 10 |
-| 10 | Model | Risk bands: Low < 0.10, Medium 0.10–0.19, High 0.19–0.50, Very High ≥ 0.50 | Aligned with the threshold |
-| 11 | Scope | Outputs are a prototype and must not be used for real credit decisions | PRD analytical boundary |
+| 10 | Model | Risk bands: Low < 0.10, Medium 0.10–0.19, High 0.19–0.70, Very High ≥ 0.70 | PRD risk-band table; High starts at the cost-based threshold, Very High = watchlist |
+| 11 | Dashboard | Watchlist default threshold 70% (adjustable 5–95%); EAD = max(September bill, 0); LGD = 0.75 (adjustable 0.45–1.00) | PRD KPI definitions |
+| 12 | Dashboard | Capital at risk = PD × EAD × LGD for flagged accounts | PRD expected-loss formula |
+| 13 | Scope | Outputs are a prototype and must not be used for real credit decisions | PRD analytical boundary |
